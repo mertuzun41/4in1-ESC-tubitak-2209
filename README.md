@@ -146,5 +146,5 @@ Bu depo şematik görselleri ve TÜBİTAK proje raporunu içerir. Düzenlenebili
 Kocaeli Üniversitesi  
 Elektronik ve Haberleşme Mühendisliği  
 
-[LinkedIn profili](https://www.linkedin.com/in/mert-uzun-b74459308)
+[LinkedIn profili](https://www.linkedin.com/in/mertuzun41/)
 

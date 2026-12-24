@@ -145,4 +145,4 @@ This repository contains schematic images and the TÜBİTAK project report. Edit
 Kocaeli University  
 Electronics and Communications Engineering
 
-[LinkedIn profile](https://www.linkedin.com/in/mert-uzun-b74459308)
+[LinkedIn profile](https://www.linkedin.com/in/mertuzun41/)
